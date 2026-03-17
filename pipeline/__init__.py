@@ -1,7 +1,9 @@
 """BRE GTM Engine pipeline — shared types."""
 
+from __future__ import annotations
+
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, Optional
 from uuid import UUID, uuid4
 
 
@@ -12,15 +14,15 @@ class SignalRecord:
     source: str
     signal_type: str
     company_name: str
-    project_name: str | None = None
-    project_size_sqm: float | None = None
-    location: str | None = None
-    postcode: str | None = None
-    state: str | None = None
-    contact_name: str | None = None
-    contact_title: str | None = None
+    project_name: Optional[str] = None
+    project_size_sqm: Optional[float] = None
+    location: Optional[str] = None
+    postcode: Optional[str] = None
+    state: Optional[str] = None
+    contact_name: Optional[str] = None
+    contact_title: Optional[str] = None
     raw_data: dict[str, Any] = field(default_factory=dict)
-    run_id: UUID | None = None
+    run_id: Optional[UUID] = None
 
 
 @dataclass
@@ -29,22 +31,22 @@ class LeadRecord:
     signal_id: UUID
     company_name: str
     country: str
-    company_size: str | None = None
-    company_revenue_est: str | None = None
-    contact_name: str | None = None
-    contact_title: str | None = None
-    contact_email: str | None = None
-    contact_linkedin: str | None = None
-    contact_phone: str | None = None
-    location: str | None = None
+    company_size: Optional[str] = None
+    company_revenue_est: Optional[str] = None
+    contact_name: Optional[str] = None
+    contact_title: Optional[str] = None
+    contact_email: Optional[str] = None
+    contact_linkedin: Optional[str] = None
+    contact_phone: Optional[str] = None
+    location: Optional[str] = None
     breeam_status: str = "none"
     leed_status: str = "none"
     project_details: dict[str, Any] = field(default_factory=dict)
     enrichment_score: int = 0
-    run_id: UUID | None = None
+    run_id: Optional[UUID] = None
 
 
-async def upsert_signals(pool, signals: list[SignalRecord]) -> int:
+async def upsert_signals(pool, signals: list) -> int:
     """Upsert signals into the database. Returns count of upserted rows."""
     if not signals:
         return 0

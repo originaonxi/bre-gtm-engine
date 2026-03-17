@@ -1,5 +1,7 @@
 """Shared async HTTP client with retry, rate limiting, and API wrappers."""
 
+from __future__ import annotations
+
 import asyncio
 import os
 import time

@@ -1,0 +1,114 @@
+[
+  {
+    "country": "UK",
+    "source": "planning",
+    "signal_type": "planning_application",
+    "company_name": "Meridian Developments Ltd",
+    "project_name": "Canary Wharf Tower 3",
+    "project_size_sqm": 45000,
+    "location": "London",
+    "postcode": "E14 5AB",
+    "state": null,
+    "contact_name": "Sarah Mitchell",
+    "contact_title": "Head of Planning",
+    "raw_data": {
+      "planning_ref": "PA/2026/1234",
+      "local_authority": "Tower Hamlets",
+      "application_type": "Full Planning Permission",
+      "project_size_sqm": 45000,
+      "project_value": 85000000,
+      "description": "Mixed-use development comprising 45,000 sqm of Grade A office space with ground floor retail and public realm improvements. Planning condition requires BREEAM Excellent.",
+      "text": "Major planning application for sustainable commercial development. Local planning authority requires sustainability certification as planning condition. Green building standards mandated.",
+      "decision_status": "pending",
+      "application_date": "2026-02-15"
+    }
+  },
+  {
+    "country": "UK",
+    "source": "contracts",
+    "signal_type": "public_tender",
+    "company_name": "NHS Property Services",
+    "project_name": "Royal Manchester Hospital Extension",
+    "project_size_sqm": 12000,
+    "location": "Manchester",
+    "postcode": "M13 9WL",
+    "state": null,
+    "contact_name": null,
+    "contact_title": null,
+    "raw_data": {
+      "contract_title": "Design and Build of Hospital Extension — BREEAM Excellent Required",
+      "buyer": "NHS Property Services",
+      "contract_value": 35000000,
+      "deadline": "2026-04-30",
+      "cpv_codes": ["45000000", "85111000"],
+      "text": "NHS trust construction project requiring sustainability assessment. Government mandates BREEAM for public sector healthcare buildings. HM Treasury Green Book requirement.",
+      "keywords_matched": ["BREEAM", "sustainability", "NHS", "public sector"]
+    }
+  },
+  {
+    "country": "USA",
+    "source": "permits",
+    "signal_type": "building_permit",
+    "company_name": "Prologis Inc",
+    "project_name": "Houston Logistics Hub Phase 2",
+    "project_size_sqm": 55742,
+    "location": "Houston, TX",
+    "postcode": null,
+    "state": "TX",
+    "contact_name": null,
+    "contact_title": null,
+    "raw_data": {
+      "permit_holder": "Prologis Inc",
+      "permit_value": 42000000,
+      "building_type": "industrial_logistics",
+      "sqft": 600000,
+      "project_value": 42000000,
+      "text": "Major industrial logistics warehouse distribution centre development. ESG-certified tenant requirements. Amazon and DHL among prospective tenants demanding sustainability credentials.",
+      "permit_date": "2026-03-01",
+      "city": "Houston"
+    }
+  },
+  {
+    "country": "USA",
+    "source": "sec_edgar",
+    "signal_type": "esg_filing",
+    "company_name": "Boston Properties Inc",
+    "project_name": null,
+    "project_size_sqm": null,
+    "location": "Boston, MA",
+    "postcode": null,
+    "state": "MA",
+    "contact_name": null,
+    "contact_title": null,
+    "raw_data": {
+      "cik": "1037540",
+      "ticker": "BXP",
+      "filing_type": "10-K",
+      "filing_date": "2026-02-28",
+      "text": "REIT with commercial property portfolio. Currently LEED certified across 60% of portfolio. Seeking additional sustainability certification for international investor requirements. ESG report published with net zero commitment by 2035. GRESB submission planned.",
+      "excerpt": "The Company has committed to achieving sustainability certification across 100% of its portfolio by 2028, exploring both LEED and alternative international certification frameworks including BREEAM.",
+      "project_value": 200000000
+    }
+  },
+  {
+    "country": "USA",
+    "source": "leed",
+    "signal_type": "leed_registration",
+    "company_name": "Hines Real Estate",
+    "project_name": "T3 Collingwood Austin",
+    "project_size_sqm": 18580,
+    "location": "Austin, TX",
+    "postcode": null,
+    "state": "TX",
+    "contact_name": null,
+    "contact_title": null,
+    "raw_data": {
+      "leed_level": "Gold",
+      "registration_date": "2025-11-15",
+      "project_type": "New Construction",
+      "sqft": 200000,
+      "text": "LEED Gold certified commercial office development. Hines expanding to UK and European markets. Dual certification being explored for international recognition.",
+      "project_value": 75000000
+    }
+  }
+]

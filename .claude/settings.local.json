@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker compose:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(pip install:*)",
+      "Bash(python3 -m pip install -q asyncpg httpx anthropic beautifulsoup4 python-dotenv rich numpy pytest pytest-asyncio)",
+      "Bash(python3 -m pytest tests/test_scorer.py tests/test_persona_matcher.py tests/test_compliance.py -v)"
+    ]
+  }
+}
